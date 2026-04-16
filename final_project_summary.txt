@@ -1,0 +1,13 @@
+FINAL INSIGHTS:
+
+Total churn users: 77
+
+Top Problems:
+action
+Fix payment gateway / show alternative payment methods    32
+Offer discount / send reminder notification               26
+Improve search results / show recommendations             19
+Name: count, dtype: int64
+
+Conclusion:
+Most users churn due to payment failures, cart abandonment, and search issues.
